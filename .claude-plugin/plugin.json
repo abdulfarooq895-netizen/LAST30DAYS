@@ -1,0 +1,6 @@
+{
+  "name": "last30days",
+  "version": "1.0.0",
+  "description": "YouTube agent skill: research what worked in a niche over the last 30 days, ranked by outlier score, with formulas and video ideas.",
+  "keywords": ["youtube", "research", "trends", "outliers", "creator"]
+}

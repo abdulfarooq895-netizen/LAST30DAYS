@@ -1,0 +1,11 @@
+{
+  "name": "last30days",
+  "owner": { "name": "abdulfarooq895-netizen" },
+  "plugins": [
+    {
+      "name": "last30days",
+      "source": "./",
+      "description": "Research what worked on YouTube in a niche over the last 30 days."
+    }
+  ]
+}
